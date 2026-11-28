@@ -15,6 +15,14 @@ If you find this project helpful, consider supporting its development!
 ### 🔹 Phisher Cloudstream Plugin Server
 [![Discord](https://api.weblutions.com/discord/invite/3VmSzGeCTz)](https://discord.gg/3VmSzGeCTz)
 
+### 📥 Install this fork
+
+Add this repository URL in **Cloudstream → Settings → Extensions → Add repository**:
+
+```
+https://raw.githubusercontent.com/mutedfalcontv/cloudstream-extensions-phisher/refs/heads/builds/repo.json
+```
+
 ---
 
 ## 🧰 Tools & Technologies
@@ -56,11 +64,11 @@ Want to learn how to add and manage Stremio addons more effectively?
 📘 **StremioX / StremioC – Written Guide**  
 Detailed explanation of StremioX (stream addons) and StremioC (catalogue addons), including usage and limitations.  
 ✨ **StremioC: Wrap stream & catalogue in [AIOStreams](https://github.com/Viren070/AIOStreams) addon for dual support.**  
-[Open guide →](https://github.com/phisher98/cloudstream-extensions-phisher/blob/master/docs/README-StremioX.md)
+[Open guide →](https://github.com/mutedfalcontv/cloudstream-extensions-phisher/blob/master/docs/README-StremioX.md)
 
 📘 **Stremio Addon – Written Guide**  
 Step-by-step instructions for adding, managing, and using Stremio addon links in Cloudstream.  
-[Open guide →](https://github.com/phisher98/cloudstream-extensions-phisher/blob/master/docs/README-StremioAddon.md)
+[Open guide →](https://github.com/mutedfalcontv/cloudstream-extensions-phisher/blob/master/docs/README-StremioAddon.md)
 
 ---
 
